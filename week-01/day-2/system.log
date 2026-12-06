@@ -1,0 +1,7 @@
+INFO user=sara action=login
+ERROR user=ali action=failed_login
+INFO user=sara action=logout
+WARNING user=mina action=high_usage
+ERROR user=ali action=access_denied
+INFO user=mina action=login
+ERROR user=sara action=timeout
