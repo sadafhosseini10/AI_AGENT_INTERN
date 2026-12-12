@@ -1,0 +1,63 @@
+[
+  {
+    "id": 1,
+    "question": "What does the CPU do?",
+    "answer": "The CPU executes program instructions.",
+    "keywords": ["cpu", "processor"]
+  },
+  {
+    "id": 2,
+    "question": "What is RAM?",
+    "answer": "RAM is short-term memory used by running programs.",
+    "keywords": ["ram", "memory"]
+  },
+  {
+    "id": 3,
+    "question": "What is a process?",
+    "answer": "A process is a running program with its own PID and memory.",
+    "keywords": ["process", "pid"]
+  },
+  {
+    "id": 4,
+    "question": "What does the pwd command do?",
+    "answer": "It shows the current folder path.",
+    "keywords": ["linux", "pwd", "path"]
+  },
+  {
+    "id": 5,
+    "question": "What does the ls command do?",
+    "answer": "It lists files and folders.",
+    "keywords": ["linux", "ls", "list files"]
+  },
+  {
+    "id": 6,
+    "question": "What does the mkdir command do?",
+    "answer": "It creates a new folder.",
+    "keywords": ["linux", "mkdir", "folder"]
+  },
+  {
+    "id": 7,
+    "question": "What is an absolute path?",
+    "answer": "It is a full path that starts from the root directory.",
+    "keywords": ["absolute path", "root"]
+  },
+  {
+    "id": 8,
+    "question": "What does the grep command do?",
+    "answer": "It shows the lines that match a search text.",
+    "keywords": ["linux", "grep", "search"]
+  },
+  {
+    "id": 9,
+    "question": "What does a pipe do in Linux?",
+    "answer": "It sends the output of one command to the input of another.",
+    "keywords": ["linux", "pipe", "output"]
+  },
+  {
+    "id": 10,
+    "question": "What does the chmod command do?",
+    "answer": "It changes file permissions.",
+    "keywords": ["linux", "chmod", "permission"]
+  }
+]
+
