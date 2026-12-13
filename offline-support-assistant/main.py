@@ -98,7 +98,7 @@ def handle_help(argument):
 
     if not results:
         print("پاسخ مرتبط پیدا نشد؛ برای ثبت مشکل از report استفاده کنید")
-    return
+        return
 
     for item in results:
         print(f"\nQ: {item['question']}")
