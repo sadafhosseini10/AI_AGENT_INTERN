@@ -97,7 +97,7 @@ def handle_help(argument):
     results = search_faq(argument)
 
     if not results:
-    print("پاسخ مرتبط پیدا نشد؛ برای ثبت مشکل از report استفاده کنید")
+        print("پاسخ مرتبط پیدا نشد؛ برای ثبت مشکل از report استفاده کنید")
     return
 
     for item in results:
