@@ -1,0 +1,5 @@
+once upon a time, I started learning git.
+Then I made my first commit.
+Every commit saved a moment.
+Now I can travel through time with Git.
+Next I will push my story to GitHub.
